@@ -1,0 +1,11 @@
+
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(øó½…üÿÿÿÿ
+W
+java:S1710U"<Remove the 'ApiResponses' wrapper from this annotation group(Å¬†—üÿÿÿÿ
+W
+java:S1710}"<Remove the 'ApiResponses' wrapper from this annotation group(Å¬†—üÿÿÿÿ
+V	java:S125"<This block of commented-out lines of code should be removed.(õóøÿÿÿÿ
+Q
+java:S1128"6Remove this unused import 'lombok.AllArgsConstructor'.(´œ¾öùÿÿÿÿ
+]
+java:S1128"BRemove this unused import 'org.springframework.web.ErrorResponse'.(Å¶âüÿÿÿÿ
